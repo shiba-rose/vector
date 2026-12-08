@@ -1,0 +1,3 @@
+C:/project/vector/build/CMakeFiles/tracer.dir
+C:/project/vector/build/CMakeFiles/edit_cache.dir
+C:/project/vector/build/CMakeFiles/rebuild_cache.dir

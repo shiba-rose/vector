@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/project/vector/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=c++20 -Wall -Wextra -o CMakeFiles\\tracer.dir\\src\\main.cpp.obj -c C:\\project\\vector\\src\\main.cpp",
+  "file": "C:/project/vector/src/main.cpp",
+  "output": "CMakeFiles/tracer.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/project/vector/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=c++20 -Wall -Wextra -o CMakeFiles\\tracer.dir\\src\\Tracer\\tracer.cpp.obj -c C:\\project\\vector\\src\\Tracer\\tracer.cpp",
+  "file": "C:/project/vector/src/Tracer/tracer.cpp",
+  "output": "CMakeFiles/tracer.dir/src/Tracer/tracer.cpp.obj"
+},
+{
+  "directory": "C:/project/vector/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=c++20 -Wall -Wextra -o CMakeFiles\\tracer.dir\\src\\Vector.cpp.obj -c C:\\project\\vector\\src\\Vector.cpp",
+  "file": "C:/project/vector/src/Vector.cpp",
+  "output": "CMakeFiles/tracer.dir/src/Vector.cpp.obj"
+},
+{
+  "directory": "C:/project/vector/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=c++20 -Wall -Wextra -o CMakeFiles\\tracer.dir\\src\\BaseVector.cpp.obj -c C:\\project\\vector\\src\\BaseVector.cpp",
+  "file": "C:/project/vector/src/BaseVector.cpp",
+  "output": "CMakeFiles/tracer.dir/src/BaseVector.cpp.obj"
+}
+]

@@ -9,13 +9,15 @@ add_compile_options(-Wall -Wextra)
 
 set(HEADERS
     src/Tracer/tracer.h
-
+    src/BaseVector.h
+    src/Vector.h
 )
 
 set(SOURCE
     src/main.cpp
     src/Tracer/tracer.cpp
-
+    src/Vector.cpp
+    src/BaseVector.cpp
 )
 
 set(PROGRAM_NAME
