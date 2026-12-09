@@ -8,9 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "C:/project/vector/src/BaseVector.cpp" "CMakeFiles/tracer.dir/src/BaseVector.cpp.obj" "gcc" "CMakeFiles/tracer.dir/src/BaseVector.cpp.obj.d"
   "C:/project/vector/src/Tracer/tracer.cpp" "CMakeFiles/tracer.dir/src/Tracer/tracer.cpp.obj" "gcc" "CMakeFiles/tracer.dir/src/Tracer/tracer.cpp.obj.d"
-  "C:/project/vector/src/Vector.cpp" "CMakeFiles/tracer.dir/src/Vector.cpp.obj" "gcc" "CMakeFiles/tracer.dir/src/Vector.cpp.obj.d"
   "C:/project/vector/src/main.cpp" "CMakeFiles/tracer.dir/src/main.cpp.obj" "gcc" "CMakeFiles/tracer.dir/src/main.cpp.obj.d"
   )
 

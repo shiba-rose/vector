@@ -128,30 +128,6 @@ tracer/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/build
 .PHONY : tracer/fast
 
-src/BaseVector.obj: src/BaseVector.cpp.obj
-.PHONY : src/BaseVector.obj
-
-# target to build an object file
-src/BaseVector.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/src/BaseVector.cpp.obj
-.PHONY : src/BaseVector.cpp.obj
-
-src/BaseVector.i: src/BaseVector.cpp.i
-.PHONY : src/BaseVector.i
-
-# target to preprocess a source file
-src/BaseVector.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/src/BaseVector.cpp.i
-.PHONY : src/BaseVector.cpp.i
-
-src/BaseVector.s: src/BaseVector.cpp.s
-.PHONY : src/BaseVector.s
-
-# target to generate assembly for a file
-src/BaseVector.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/src/BaseVector.cpp.s
-.PHONY : src/BaseVector.cpp.s
-
 src/Tracer/tracer.obj: src/Tracer/tracer.cpp.obj
 .PHONY : src/Tracer/tracer.obj
 
@@ -175,30 +151,6 @@ src/Tracer/tracer.s: src/Tracer/tracer.cpp.s
 src/Tracer/tracer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/src/Tracer/tracer.cpp.s
 .PHONY : src/Tracer/tracer.cpp.s
-
-src/Vector.obj: src/Vector.cpp.obj
-.PHONY : src/Vector.obj
-
-# target to build an object file
-src/Vector.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/src/Vector.cpp.obj
-.PHONY : src/Vector.cpp.obj
-
-src/Vector.i: src/Vector.cpp.i
-.PHONY : src/Vector.i
-
-# target to preprocess a source file
-src/Vector.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/src/Vector.cpp.i
-.PHONY : src/Vector.cpp.i
-
-src/Vector.s: src/Vector.cpp.s
-.PHONY : src/Vector.s
-
-# target to generate assembly for a file
-src/Vector.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/src/Vector.cpp.s
-.PHONY : src/Vector.cpp.s
 
 src/main.obj: src/main.cpp.obj
 .PHONY : src/main.obj
@@ -233,15 +185,9 @@ help:
 	@echo ... edit_cache
 	@echo ... rebuild_cache
 	@echo ... tracer
-	@echo ... src/BaseVector.obj
-	@echo ... src/BaseVector.i
-	@echo ... src/BaseVector.s
 	@echo ... src/Tracer/tracer.obj
 	@echo ... src/Tracer/tracer.i
 	@echo ... src/Tracer/tracer.s
-	@echo ... src/Vector.obj
-	@echo ... src/Vector.i
-	@echo ... src/Vector.s
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s

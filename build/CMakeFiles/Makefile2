@@ -84,12 +84,12 @@ clean: CMakeFiles/tracer.dir/clean
 CMakeFiles/tracer.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\project\vector\build\CMakeFiles --progress-num=1,2,3,4,5 "Built target tracer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\project\vector\build\CMakeFiles --progress-num=1,2,3 "Built target tracer"
 .PHONY : CMakeFiles/tracer.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/tracer.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\project\vector\build\CMakeFiles 5
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\project\vector\build\CMakeFiles 3
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/tracer.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start C:\project\vector\build\CMakeFiles 0
 .PHONY : CMakeFiles/tracer.dir/rule
@@ -101,7 +101,7 @@ tracer: CMakeFiles/tracer.dir/rule
 # codegen rule for target.
 CMakeFiles/tracer.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\tracer.dir\build.make CMakeFiles/tracer.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\project\vector\build\CMakeFiles --progress-num=1,2,3,4,5 "Finished codegen for target tracer"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\project\vector\build\CMakeFiles --progress-num=1,2,3 "Finished codegen for target tracer"
 .PHONY : CMakeFiles/tracer.dir/codegen
 
 # clean rule for target.

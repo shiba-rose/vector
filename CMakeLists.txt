@@ -11,13 +11,12 @@ set(HEADERS
     src/Tracer/tracer.h
     src/BaseVector.h
     src/Vector.h
+    src/Allocator.h
 )
 
 set(SOURCE
     src/main.cpp
     src/Tracer/tracer.cpp
-    src/Vector.cpp
-    src/BaseVector.cpp
 )
 
 set(PROGRAM_NAME

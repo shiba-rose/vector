@@ -1,10 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/tracer.dir/src/BaseVector.cpp.obj"
-  "CMakeFiles/tracer.dir/src/BaseVector.cpp.obj.d"
   "CMakeFiles/tracer.dir/src/Tracer/tracer.cpp.obj"
   "CMakeFiles/tracer.dir/src/Tracer/tracer.cpp.obj.d"
-  "CMakeFiles/tracer.dir/src/Vector.cpp.obj"
-  "CMakeFiles/tracer.dir/src/Vector.cpp.obj.d"
   "CMakeFiles/tracer.dir/src/main.cpp.obj"
   "CMakeFiles/tracer.dir/src/main.cpp.obj.d"
   "libtracer.dll.a"
